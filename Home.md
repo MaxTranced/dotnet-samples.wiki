@@ -12,8 +12,7 @@ Why does it exist? To enable more clarity when expressing intent. See https://do
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
-
-How is it defined? Not for the faint of heart, but quite clear if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
+How is it defined? Not for the faint of heart, but quite useful if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
 
 ## Is it that easy? Gotchas
 
