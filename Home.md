@@ -9,7 +9,7 @@ Go through the tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/up
 ## Understanding the nullable references feature
 
 
-## This is part of the GoTech World 2019 agenda
+## This is part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
 
