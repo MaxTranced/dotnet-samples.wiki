@@ -15,6 +15,10 @@ https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0
 
 How is it defined? Not for the faint of heart, but quite clear if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
 
+## Is it that easy? Gotchas
+
+https://www.infoq.com/articles/csharp-nullable-reference-case-study/
+
 ## Extra assignments
 
 ### Run-time representation
