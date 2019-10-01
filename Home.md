@@ -8,3 +8,12 @@ Go through the tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/up
 
 ## Understanding the nullable references feature
 
+
+## This is part of the GoTech World 2019 agenda
+
+Full workshop description follows:
+
+### C# 8.0 Nullable Reference Types
+
+The new language version, expected to launch in September 2019 together with .NET Core 3.0, introduces nullable reference types, aiming to prevent null reference exceptions. We will look at the feature and discover together why it was added to the language, how it works in practice and how to migrate an existing codebase to using it. We will roughly follow the official documentation tutorial ("Migrate existing code with nullable reference types" here https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references ) and explore the topics that come up during the workshop. If you've already gone through the tutorial do not despair: there will be more advanced assignments and questions that you can explore on your own and everyone will be assigned a partner to help out when in trouble, so there should be plenty of opportunity to not get bored.
+Prerequisites: Visual Studio installation with support for C# 8.0. Other toolsets (Rider, Visual Studio Code, etc.) can be used, but it is unlikely that there will be time to address any differences from Visual Studio or issues that come up during the workshop.
