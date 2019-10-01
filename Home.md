@@ -8,6 +8,12 @@ Go through the tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/up
 
 ## Understanding the nullable references feature
 
+Why does it exist? To enable more clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types
+and
+https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
+
+
+How is it defined? Not for the faint of heart, but quite clear if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
 
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
