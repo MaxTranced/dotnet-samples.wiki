@@ -12,7 +12,11 @@ Why does it exist? To enable more clarity when expressing intent. See https://do
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
-How is it defined? Not for the faint of heart, but quite useful if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
+What is the obviously implied but not too clearly stated design goal? Backwards compatibility and 
+
+How is it defined?
+The main documentation page is at https://docs.microsoft.com/dotnet/csharp/nullable-references
+Not for the faint of heart, but quite useful if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
 
 ## Is it that easy? Gotchas
 
@@ -31,6 +35,17 @@ https://blog.rsuter.com/the-output-of-nullable-reference-types-and-how-to-reflec
 https://github.com/dotnet/corefx/issues/36222
 
 Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implements run-time reflection of nullability. Implement your own light-weight version of what this does and/or find and fix bugs in that implementation.
+
+## Interesting links and further references
+
+https://github.com/dotnet/csharplang/issues/36 and https://github.com/dotnet/csharplang/issues/790 If you ever want to add a feature to the C# language...
+
+https://habr.com/en/company/pvs-studio/blog/455234/ static analysis, pros and cons, emotional programming...
+
+https://www.infoq.com/news/2019/06/CSharp-8-More-Nullable-Reference/ stuff you may not think of when adding such a feature, but stuff that does actually come up...
+
+https://github.com/dotnet/csharplang/issues/2145 the "dammit" operator could have done more! But that is quite controversial (Load 137 hidden items?)...
+
 
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
