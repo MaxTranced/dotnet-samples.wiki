@@ -29,7 +29,7 @@ https://www.infoq.com/articles/csharp-nullable-reference-case-study/
 
 ### Compare JCL + Kotlin decisions to the BCL + C# decisions
 
-Implement a generic Map / Dictionary that does not allow for new values. Do it in both Kotlin and C# and compare the resulting code.
+Implement a generic Map / Dictionary that does not allow for null values. Do it in both Kotlin and C# and compare the resulting code and the run-time implications.
 
 https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Map.html#get(java.lang.Object)
 
