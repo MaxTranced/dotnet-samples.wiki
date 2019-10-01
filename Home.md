@@ -15,6 +15,17 @@ https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0
 
 How is it defined? Not for the faint of heart, but quite clear if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
 
+## Extra assignments
+
+### Run-time representation
+
+Look over https://github.com/dotnet/roslyn/blob/master/docs/features/nullable-metadata.md
+Write code that does not have this feature enabled (or using the old tool-chain) and compile + disassemble. Modify the code to enable this feature using the new tool-chain and compile + disassemble. Compare the output.
+
+You may find these helpful: https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/ https://blog.rsuter.com/the-output-of-nullable-reference-types-and-how-to-reflect-it/
+
+Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implements run-time reflection of nullability. Implement your own light-weight version of what this does and/or find and fix bugs in that implementation.
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
