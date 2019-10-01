@@ -8,21 +8,21 @@ Go through the tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/up
 
 ## Understanding the nullable references feature
 
-Why does it exist?
+### Why does it exist?
 
 To enable more clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
-Why is null to be avoided if possible?
+### Why is null to be avoided if possible?
 
 https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/
 
-What is the obviously implied but not too clearly stated design goal?
+### What is the obviously implied but not too clearly stated design goal?
 
 Backwards compatibility and easy migration.
 
-How is it defined?
+### How is it defined?
 
 The main documentation page is at https://docs.microsoft.com/dotnet/csharp/nullable-references
 
