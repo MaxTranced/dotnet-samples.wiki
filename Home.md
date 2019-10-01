@@ -28,6 +28,12 @@ The main documentation page is at https://docs.microsoft.com/dotnet/csharp/nulla
 
 Not for the faint of heart, but quite useful if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
 
+### Other relevant features
+
+https://docs.microsoft.com/dotnet/csharp/language-reference/operators/null-coalescing-operator
+
+https://docs.microsoft.com/dotnet/csharp/language-reference/operators/member-access-operators#null-conditional-operators--and-
+
 ## Is it that easy? Gotchas
 
 https://www.infoq.com/articles/csharp-nullable-reference-case-study/
