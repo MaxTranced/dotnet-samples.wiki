@@ -40,6 +40,8 @@ https://docs.microsoft.com/dotnet/csharp/nullable-attributes
 
 https://www.infoq.com/articles/csharp-nullable-reference-case-study/
 
+https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/
+
 ## Extra assignments
 
 ### Compare JCL + Kotlin decisions to the BCL + C# decisions
