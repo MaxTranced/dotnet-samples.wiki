@@ -12,7 +12,10 @@ Why does it exist? To enable more clarity when expressing intent. See https://do
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
-What is the obviously implied but not too clearly stated design goal? Backwards compatibility and 
+Why is null to be avoided if possible?
+https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/
+
+What is the obviously implied but not too clearly stated design goal? Backwards compatibility and easy migration.
 
 How is it defined?
 The main documentation page is at https://docs.microsoft.com/dotnet/csharp/nullable-references
@@ -23,6 +26,16 @@ Not for the faint of heart, but quite useful if you're into compilers, see https
 https://www.infoq.com/articles/csharp-nullable-reference-case-study/
 
 ## Extra assignments
+
+### Compare JCL + Kotlin decisions to the BCL + C# decisions
+
+Implement a generic Map / Dictionary that does not allow for new values. Do it in both Kotlin and C# and compare the resulting code.
+
+https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Map.html#get(java.lang.Object)
+
+https://docs.microsoft.com/ro-ro/dotnet/api/system.collections.generic.dictionary-2.item
+
+Interesting read: http://www.natpryce.com/articles/000818.html
 
 ### Run-time representation
 
