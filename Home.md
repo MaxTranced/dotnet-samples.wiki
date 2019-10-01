@@ -34,6 +34,8 @@ https://docs.microsoft.com/dotnet/csharp/language-reference/operators/null-coale
 
 https://docs.microsoft.com/dotnet/csharp/language-reference/operators/member-access-operators#null-conditional-operators--and-
 
+https://docs.microsoft.com/dotnet/csharp/nullable-attributes
+
 ## Is it that easy? Gotchas
 
 https://www.infoq.com/articles/csharp-nullable-reference-case-study/
