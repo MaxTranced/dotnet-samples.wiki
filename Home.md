@@ -51,7 +51,7 @@ Implement a generic Map / Dictionary that does not allow for null values. Do it 
 
 https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/Map.html#get(java.lang.Object)
 
-https://docs.microsoft.com/ro-ro/dotnet/api/system.collections.generic.dictionary-2.item
+https://docs.microsoft.com/dotnet/api/system.collections.generic.dictionary-2.item
 
 Interesting read: http://www.natpryce.com/articles/000818.html
 
