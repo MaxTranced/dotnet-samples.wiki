@@ -82,6 +82,8 @@ https://devblogs.microsoft.com/dotnet/try-out-nullable-reference-types/ some iss
 
 Announcements of the feature https://docs.microsoft.com/dotnet/csharp/whats-new/csharp-8#nullable-reference-types and https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/
 
+First Visual Studio version with full C# 8.0 support: https://devblogs.microsoft.com/visualstudio/dot-net-core-support-in-visual-studio-2019-version-16-3/
+
 How Entity Framework is already using nullable reference types: https://devblogs.microsoft.com/dotnet/announcing-ef-core-3-0-and-ef-6-3-general-availability/
 
 Not directly related to any of this, but really good to know in case you didn't already read this one... https://devblogs.microsoft.com/dotnet/net-core-is-the-future-of-net/
