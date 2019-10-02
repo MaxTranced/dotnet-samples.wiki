@@ -107,6 +107,8 @@ How Entity Framework is already using nullable reference types: https://devblogs
 
 Nice early overview http://code.fitness/post/2019/02/nullableattribute.html
 
+Really early post on this whole thing https://devblogs.microsoft.com/dotnet/building-c-8-0/
+
 Kind of off-topic for .NET, but interesting insights into API design using this https://softwareengineering.stackexchange.com/questions/387674/c-8-non-nullable-references-and-the-try-pattern
 
 Not directly related to any of this, but really good to know in case you didn't already read this one... https://devblogs.microsoft.com/dotnet/net-core-is-the-future-of-net/
