@@ -1,15 +1,12 @@
 Titulescu
-
 !romexpo123!
 
 
 Max's Laptop (2.4 GHz)
-
 nullreference
 
 
 Max's phone (5 GHz)
-
 nullreference
 
 # Main goal
