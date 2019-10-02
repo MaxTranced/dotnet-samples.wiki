@@ -3,12 +3,12 @@ Titulescu
 !romexpo123!
 
 
-Max's Laptop (5 GHz)
+Max's Laptop (2.4 GHz)
 
 nullreference
 
 
-Max's phone (2.4 GHz)
+Max's phone (5 GHz)
 
 nullreference
 
