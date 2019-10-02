@@ -68,6 +68,8 @@ Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implement
 
 ## Interesting links and further references
 
+Noda time migration: https://codeblog.jonskeet.uk/2018/04/21/first-steps-with-nullable-reference-types/ and 
+
 https://github.com/dotnet/csharplang/issues/36 and https://github.com/dotnet/csharplang/issues/790 If you ever want to add a feature to the C# language...
 
 https://habr.com/en/company/pvs-studio/blog/455234/ static analysis, pros and cons, emotional programming...
@@ -78,7 +80,7 @@ https://github.com/dotnet/csharplang/issues/2145 the "dammit" operator could hav
 
 https://stackoverflow.com/questions/54593923/nullable-reference-types-with-generic-return-type
 https://stackoverflow.com/questions/55975211/nullable-reference-types-how-to-specify-t-type-without-constraining-to-class
-https://devblogs.microsoft.com/dotnet/try-out-nullable-reference-types/ some issues with generics and nullable types
+https://devblogs.microsoft.com/dotnet/try-out-nullable-reference-types/ some issues with generics and nullable types; also https://docs.microsoft.com/dotnet/csharp/programming-guide/generics/constraints-on-type-parameters#notnull-constraint
 
 Announcements of the feature https://docs.microsoft.com/dotnet/csharp/whats-new/csharp-8#nullable-reference-types and https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/
 
