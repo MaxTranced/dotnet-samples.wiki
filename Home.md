@@ -46,7 +46,7 @@ https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/
 
 Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
 
-There is a fix pending at https://github.com/dotnet/samples/pull/1593
+There is a fix pending at https://github.com/dotnet/samples/pull/1593 For the code with the fix already applied, clone https://github.com/MaxTranced/dotnet-samples.git
 
 ## Extra assignments
 
