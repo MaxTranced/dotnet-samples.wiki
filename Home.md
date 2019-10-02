@@ -11,7 +11,7 @@ Fix pending at https://github.com/dotnet/samples/pull/1593
 
 ### Why does it exist?
 
-To enable more clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types
+To enable more clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types (fix pending at https://github.com/dotnet/docs/pull/14890 )
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
