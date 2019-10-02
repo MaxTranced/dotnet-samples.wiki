@@ -1,7 +1,6 @@
 # Main goal
 
-Go through the tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
-Fix pending at https://github.com/dotnet/samples/pull/1593
+Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
 
 ## Prerequisites
 
@@ -9,21 +8,21 @@ Fix pending at https://github.com/dotnet/samples/pull/1593
 
 ## Understanding the nullable references feature
 
-### Why does it exist?
-
-To enable more clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types (fix pending at https://github.com/dotnet/docs/pull/14890 )
-and
-https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
-
-### Why is null to be avoided if possible?
+### What is the problem? Why is null to be avoided if possible?
 
 https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-Tony-Hoare/
+
+### How does the new C# 8.0 "best practice" code look like?
+
+More clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types (fix pending at https://github.com/dotnet/docs/pull/14890 )
+and
+https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
 ### What is the obviously implied but not too clearly stated design goal?
 
 Backwards compatibility and easy migration.
 
-### How is it defined?
+### How is the feature defined?
 
 The main documentation page is at https://docs.microsoft.com/dotnet/csharp/nullable-references
 
@@ -42,6 +41,12 @@ https://docs.microsoft.com/dotnet/csharp/nullable-attributes
 https://www.infoq.com/articles/csharp-nullable-reference-case-study/
 
 https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/
+
+## Assignment
+
+Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
+
+There is a fix pending at https://github.com/dotnet/samples/pull/1593
 
 ## Extra assignments
 
