@@ -1,6 +1,7 @@
 # Main goal
 
 Go through the tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
+Fix pending at https://github.com/dotnet/samples/pull/1593
 
 ## Prerequisites
 
