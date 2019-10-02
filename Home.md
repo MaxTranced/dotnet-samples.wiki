@@ -80,6 +80,11 @@ https://stackoverflow.com/questions/54593923/nullable-reference-types-with-gener
 https://stackoverflow.com/questions/55975211/nullable-reference-types-how-to-specify-t-type-without-constraining-to-class
 https://devblogs.microsoft.com/dotnet/try-out-nullable-reference-types/ some issues with generics and nullable types
 
+Announcements of the feature https://docs.microsoft.com/dotnet/csharp/whats-new/csharp-8#nullable-reference-types and https://devblogs.microsoft.com/dotnet/announcing-net-core-3-0/
+
+How Entity Framework is already using nullable reference types: https://devblogs.microsoft.com/dotnet/announcing-ef-core-3-0-and-ef-6-3-general-availability/
+
+Not directly related to any of this, but really good to know in case you didn't already read this one... https://devblogs.microsoft.com/dotnet/net-core-is-the-future-of-net/
 
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
