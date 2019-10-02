@@ -76,6 +76,10 @@ https://www.infoq.com/news/2019/06/CSharp-8-More-Nullable-Reference/ stuff you m
 
 https://github.com/dotnet/csharplang/issues/2145 the "dammit" operator could have done more! But that is quite controversial (Load 137 hidden items?)...
 
+https://stackoverflow.com/questions/54593923/nullable-reference-types-with-generic-return-type
+https://stackoverflow.com/questions/55975211/nullable-reference-types-how-to-specify-t-type-without-constraining-to-class
+https://devblogs.microsoft.com/dotnet/try-out-nullable-reference-types/ some issues with generics and nullable types
+
 
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
