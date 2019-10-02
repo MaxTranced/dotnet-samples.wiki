@@ -105,6 +105,10 @@ First Visual Studio version with full C# 8.0 support: https://devblogs.microsoft
 
 How Entity Framework is already using nullable reference types: https://devblogs.microsoft.com/dotnet/announcing-ef-core-3-0-and-ef-6-3-general-availability/
 
+Nice early overview http://code.fitness/post/2019/02/nullableattribute.html
+
+Kind of off-topic for .NET, but interesting insights into API design using this https://softwareengineering.stackexchange.com/questions/387674/c-8-non-nullable-references-and-the-try-pattern
+
 Not directly related to any of this, but really good to know in case you didn't already read this one... https://devblogs.microsoft.com/dotnet/net-core-is-the-future-of-net/
 
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
