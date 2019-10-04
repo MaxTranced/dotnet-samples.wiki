@@ -72,9 +72,12 @@ Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implement
 
 ## Interesting links and further references
 
-Noda time migration: https://codeblog.jonskeet.uk/2018/04/21/first-steps-with-nullable-reference-types/ and 
+Noda time migration: https://codeblog.jonskeet.uk/2018/04/21/first-steps-with-nullable-reference-types/
 
-https://github.com/dotnet/csharplang/issues/36 and https://github.com/dotnet/csharplang/issues/790 If you ever want to add a feature to the C# language...
+https://github.com/dotnet/csharplang/issues/36
+and
+https://github.com/dotnet/csharplang/issues/790
+If you ever want to add a feature to the C# language...
 
 https://habr.com/en/company/pvs-studio/blog/455234/ static analysis, pros and cons, emotional programming, that apparently didn't make it to the final release of the feature...
 
