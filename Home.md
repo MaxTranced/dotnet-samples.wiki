@@ -1,14 +1,3 @@
-Titulescu
-!romexpo123!
-
-
-Max's Laptop (2.4 GHz)
-nullreference
-
-
-Max's phone (5 GHz)
-nullreference
-
 # Main goal
 
 Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
@@ -25,7 +14,7 @@ https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-T
 
 ### How does the new C# 8.0 "best practice" code look like?
 
-More clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types (fix pending at https://github.com/dotnet/docs/pull/14890 )
+More clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
@@ -56,8 +45,6 @@ https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/
 ## Assignment
 
 Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
-
-There is a fix pending at https://github.com/dotnet/samples/pull/1593 For the code with the fix already applied, clone https://github.com/MaxTranced/dotnet-samples.git
 
 ## Extra assignments
 
