@@ -74,6 +74,8 @@ Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implement
 
 Noda time migration: https://codeblog.jonskeet.uk/2018/04/21/first-steps-with-nullable-reference-types/
 
+List of related warnings: https://edument.se/en/news/exploring-the-non-nullable-type-warnings-in-c-8
+
 https://github.com/dotnet/csharplang/issues/36
 and
 https://github.com/dotnet/csharplang/issues/790
