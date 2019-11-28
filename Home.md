@@ -72,6 +72,8 @@ Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implement
 
 ## Interesting links and further references
 
+Recommended timeline for migrating to using this: https://devblogs.microsoft.com/dotnet/embracing-nullable-reference-types/
+
 Noda time migration: https://codeblog.jonskeet.uk/2018/04/21/first-steps-with-nullable-reference-types/
 
 List of related warnings: https://edument.se/en/news/exploring-the-non-nullable-type-warnings-in-c-8
