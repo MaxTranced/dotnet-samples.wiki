@@ -107,6 +107,9 @@ Interesting insights into API design using this https://softwareengineering.stac
 
 Not directly related to any of this, but really good to know in case you didn't already read this one... https://devblogs.microsoft.com/dotnet/net-core-is-the-future-of-net/
 
+A write-up from JetBrains
+https://blog.jetbrains.com/dotnet/2020/05/26/nullable-contexts-nullable-attributes/
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
