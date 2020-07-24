@@ -110,6 +110,12 @@ Not directly related to any of this, but really good to know in case you didn't 
 A write-up from JetBrains
 https://blog.jetbrains.com/dotnet/2020/05/26/nullable-contexts-nullable-attributes/
 
+And a webinar
+https://blog.jetbrains.com/dotnet/2020/07/13/how-to-stop-worrying-and-adopt-nullable-reference-types-webinar-recording/
+
+C# 9.0 follow-up
+https://daveabrock.com/2020/06/24/simplified-null-validation
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
