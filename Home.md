@@ -116,6 +116,9 @@ https://blog.jetbrains.com/dotnet/2020/07/13/how-to-stop-worrying-and-adopt-null
 C# 9.0 follow-up
 https://daveabrock.com/2020/06/24/simplified-null-validation
 
+Null & Void – Everything About Nothing in .NET, by Stefan Pölz
+https://www.youtube.com/watch?v=h7uVMKPHGtM
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
