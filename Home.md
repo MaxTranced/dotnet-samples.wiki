@@ -119,6 +119,9 @@ https://daveabrock.com/2020/06/24/simplified-null-validation
 Null & Void – Everything About Nothing in .NET, by Stefan Pölz
 https://www.youtube.com/watch?v=h7uVMKPHGtM
 
+Async/Await Calls Gotcha with the CSharp ? Null Propagator
+https://weblog.west-wind.com/posts/2021/May/15/Async-Await-with-the-Null-Propagator
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
