@@ -122,6 +122,12 @@ https://www.youtube.com/watch?v=h7uVMKPHGtM
 Async/Await Calls Gotcha with the CSharp ? Null Propagator
 https://weblog.west-wind.com/posts/2021/May/15/Async-Await-with-the-Null-Propagator
 
+Description of the feature on Channel 9
+https://channel9.msdn.com/Shows/On-NET/C-Language-Highlights-Nullable-Reference-Types
+
+Jetbrains tooling for nullable types
+https://blog.jetbrains.com/dotnet/2021/06/29/whats-new-for-csharp-nullable-reference-types-in-resharper-and-rider-2021-2-eap/
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
