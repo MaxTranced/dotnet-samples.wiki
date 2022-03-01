@@ -128,6 +128,12 @@ https://channel9.msdn.com/Shows/On-NET/C-Language-Highlights-Nullable-Reference-
 Jetbrains tooling for nullable types
 https://blog.jetbrains.com/dotnet/2021/06/29/whats-new-for-csharp-nullable-reference-types-in-resharper-and-rider-2021-2-eap/
 
+C# Nullable Features thru the times
+https://csharp.christiannagel.com/2022/02/14/nullable/
+
+C# 11.0 preview: parameter null checking
+https://endjin.com/blog/2022/02/csharp-11-preview-parameter-null-checking
+
 ## Part of the GoTech World 2019 [agenda](https://gotech.world/agenda/)
 
 Full workshop description follows:
