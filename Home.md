@@ -44,7 +44,7 @@ https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/
 
 ## Assignment
 
-Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
+Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/whats-new/tutorials/nullable-reference-types
 
 ## Extra assignments
 
@@ -64,9 +64,12 @@ Look over https://github.com/dotnet/roslyn/blob/master/docs/features/nullable-me
 Write code that does not have this feature enabled (or using the old tool-chain) and compile + disassemble; try to also use generics, value types and other nice edge-cases that you can think of for this feature. Modify the code to enable this feature using the new tool-chain (potentially add some nullable types to the existing code) and compile + disassemble. Compare the output.
 
 You may find these helpful:
+
 https://codeblog.jonskeet.uk/2019/02/10/nullableattribute-and-c-8/
+
 https://blog.rsuter.com/the-output-of-nullable-reference-types-and-how-to-reflect-it/
-https://github.com/dotnet/corefx/issues/36222
+
+https://github.com/dotnet/runtime/issues/29039
 
 Bonus: figure out how https://github.com/RicoSuter/Namotion.Reflection implements run-time reflection of nullability. Implement your own light-weight version of what this does and/or find and fix bugs in that implementation.
 
@@ -80,7 +83,7 @@ List of related warnings: https://edument.se/en/news/exploring-the-non-nullable-
 
 https://github.com/dotnet/csharplang/issues/36
 and
-https://github.com/dotnet/csharplang/issues/790
+https://github.com/dotnet/csharplang/discussions/790
 If you ever want to add a feature to the C# language...
 
 https://habr.com/en/company/pvs-studio/blog/455234/ static analysis, pros and cons, emotional programming, that apparently didn't make it to the final release of the feature...
