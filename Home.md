@@ -1,10 +1,10 @@
 # Main goal
 
-Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/tutorials/upgrade-to-nullable-references
+Go through the null references migration tutorial at https://docs.microsoft.com/dotnet/csharp/nullable-migration-strategies
 
 ## Prerequisites
 
-[Visual Studio installation](https://visualstudio.microsoft.com/) ([16.3.0](https://docs.microsoft.com/visualstudio/releases/2019/release-notes#--visual-studio-2019-version-1630) or later)
+[Visual Studio installation](https://visualstudio.microsoft.com/) ([16.3.0](https://docs.microsoft.com/visualstudio/releases/2019/release-notes-v16.3#--visual-studio-2019-version-1630) or later)
 
 ## Understanding the nullable references feature
 
@@ -14,7 +14,7 @@ https://www.infoq.com/presentations/Null-References-The-Billion-Dollar-Mistake-T
 
 ### How does the new C# 8.0 "best practice" code look like?
 
-More clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/tutorials/nullable-reference-types
+More clarity when expressing intent. See https://docs.microsoft.com/dotnet/csharp/whats-new/tutorials/nullable-reference-types
 and
 https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types
 
@@ -26,7 +26,7 @@ Backwards compatibility and easy migration.
 
 The main documentation page is at https://docs.microsoft.com/dotnet/csharp/nullable-references
 
-Not for the faint of heart, but quite useful if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-8.0/nullable-reference-types-specification
+Not for the faint of heart, but quite useful if you're into compilers, see https://docs.microsoft.com/dotnet/csharp/language-reference/proposals/csharp-9.0/nullable-reference-types-specification
 
 ### Other relevant features
 
@@ -34,7 +34,7 @@ https://docs.microsoft.com/dotnet/csharp/language-reference/operators/null-coale
 
 https://docs.microsoft.com/dotnet/csharp/language-reference/operators/member-access-operators#null-conditional-operators--and-
 
-https://docs.microsoft.com/dotnet/csharp/nullable-attributes
+https://docs.microsoft.com/dotnet/csharp/language-reference/attributes/nullable-analysis
 
 ## Is it that easy? Gotchas
 
